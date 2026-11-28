@@ -8,6 +8,9 @@ exists today.
 
 ## 0.2.0 (2026-10-18, current build)
 
+- Update direct Rust dependency requirements and refresh 23 compatible locked
+  packages. Remove the unused `objc2-foundation` workspace dependency and
+  unused workspace metadata.
 - Refresh 54 locked Rust packages to the latest releases compatible with the
   existing workspace requirements and Rust 1.98.1.
 - Fix search freezing the whole app on broad queries: the search worker
