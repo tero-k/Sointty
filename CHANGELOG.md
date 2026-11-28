@@ -8,9 +8,27 @@ later changes are listed under `Unreleased`.
 
 ## Unreleased
 
-- Update direct Rust dependency requirements and refresh 23 compatible locked
-  packages. Remove the unused `objc2-foundation` workspace dependency and
-  unused workspace metadata.
+### 2026-11-28
+
+- Raise direct dependency requirements: `rtrb` 0.4.0 to 0.4.1, `windows`
+  0.62 to 0.62.2, `toml` 1.1.6 to 1.2.3, `lofty` 0.25.4 to 0.25.5,
+  `block2` 0.6 to 0.6.2, `ffmpeg-next` 9.0.0 to 9.1.0, and `rand` 0.10 to
+  0.10.4.
+- Update 23 compatible locked packages:
+  - `allocator-api2` 0.2.21 to 0.2.22, `anyhow` 1.0.104 to 1.0.105, `cc`
+    1.11.2 to 1.12.0, `crc32fast` 1.5.5 to 1.5.6, and `find-msvc-tools`
+    0.1.15 to 0.1.16.
+  - `hashbrown` 0.17.1 to 0.17.2, `litrs` 1.0.1 to 1.1.0, `nix` 0.31.3 to
+    0.31.4, `opusic-sys` 0.7.7 to 0.7.8, and `pin-project-lite` 0.2.17 to
+    0.2.18.
+  - `pest`, `pest_derive`, `pest_generator`, and `pest_meta` 2.9.6 to 2.9.7.
+  - `regex` 1.13.1 to 1.13.2, `regex-automata` 0.4.18 to 0.4.19, and
+    `regex-syntax` 0.8.11 to 0.8.12.
+  - `smallvec` 1.16.5 to 1.16.6, `toml` 1.2.1 to 1.2.3, `toml_parser`
+    1.1.5 to 1.1.7, `ucd-trie` 0.1.7 to 0.1.8, `uuid` 1.29.2 to 1.29.3,
+    and `zlib-rs` 0.6.8 to 0.6.9.
+- Remove the unused `atomic` 0.6.1 lockfile entry, the `objc2-foundation`
+  workspace dependency, and the unused workspace `repository` field.
 
 ## 0.2.0 (2026-10-18, current build)
 
