@@ -15,3 +15,23 @@
   Git-configured user name and email as both author and committer, with no AI
   co-author or identity override. Never push, merge, rewrite history, or
   bypass signing and review requirements unless explicitly instructed.
+
+## Git workflow (standing strategy)
+
+- `main` is always releasable. Do not commit directly to `main`; develop every
+  change on a short-lived branch.
+- Branch naming: `feat/<slug>` for features, `fix/<slug>` for bugs,
+  `docs/<slug>` for documentation, `chore/<slug>` for maintenance (refactors,
+  dependency bumps, tooling). One concern per branch.
+- Keep commits small and focused with imperative subjects; each commit should
+  build and pass tests on its own where practical.
+- Open a pull request for every branch, even when working solo: describe why
+  and what changed, list checks run and limitations, self-review the full
+  diff, and link relevant issues.
+- Merge with a squash merge so `main` stays linear and each change is one
+  commit; never force-push `main`, never rewrite published history.
+- Before merging: `cargo test --workspace` passes, playback-affecting changes
+  verified on real hardware when a device is available, and the PR checks are
+  green.
+- Version bumps and `CHANGELOG.md` updates happen in a dedicated release
+  commit/branch, separate from feature work.
