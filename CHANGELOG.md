@@ -3,14 +3,17 @@
 These are retrospectively named development milestones based on dated commits.
 They are not tagged or published releases, and the 0.1.x numbers were not the
 manifest versions at those dates; they exist to summarize how the project
-evolved toward the current build. Only `0.2.0` describes the code as it
-exists today.
+evolved toward the current build. `0.2.0` is the current manifest version;
+later changes are listed under `Unreleased`.
 
-## 0.2.0 (2026-10-18, current build)
+## Unreleased
 
 - Update direct Rust dependency requirements and refresh 23 compatible locked
   packages. Remove the unused `objc2-foundation` workspace dependency and
   unused workspace metadata.
+
+## 0.2.0 (2026-10-18, current build)
+
 - Refresh 54 locked Rust packages to the latest releases compatible with the
   existing workspace requirements and Rust 1.98.1.
 - Fix search freezing the whole app on broad queries: the search worker
