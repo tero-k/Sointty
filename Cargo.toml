@@ -32,7 +32,7 @@ rtrb = "0.4.1"
 crossbeam-channel = "0.5.17"
 symphonia = { version = "0.6.1", features = ["aac", "aiff", "alac", "isomp4", "mp3"] }
 alsa = "0.12.1"
-windows = "0.62.2"
+windows = "0.101.0"
 objc2-core-audio = "0.3.2"
 objc2-audio-toolbox = "0.3.2"
 audio_thread_priority = "0.38.0"
