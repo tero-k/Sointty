@@ -8,6 +8,17 @@ later changes are listed under `Unreleased`.
 
 ## Unreleased
 
+### 2026-12-19
+
+- Raise direct dependency requirements: `alsa` 0.12.1 to 0.12.2, `windows`
+  0.62.2 to 0.101.0, `serde` 1.0.229 to 1.0.230, `lofty` 0.25.5 to 0.26.0,
+  `rusqlite` 0.43.0 to 0.44.0, and `rand` 0.10.4 to 0.10.5.
+- Refresh compatible locked dependencies, replacing the yanked `serde`,
+  `serde_core`, and `serde_derive` 1.0.229 and `pin-project-lite` 0.2.18
+  releases.
+- Adapt WASAPI device-friendly-name conversion to the explicit `BSTR` display
+  adapter required by `windows` 0.101.
+
 ### 2026-11-28
 
 - Raise direct dependency requirements: `rtrb` 0.4.0 to 0.4.1, `windows`
