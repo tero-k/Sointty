@@ -869,7 +869,7 @@ fn friendly_name(endpoint: &IMMDevice) -> Result<String, PlayerError> {
         unsafe { store.GetValue(&PKEY_DEVICE_FRIENDLY_NAME) }.map_err(|_| PlayerError::Output)?;
     let name = unsafe { PropVariantToBSTR(&value) }
         .map_err(|_| PlayerError::Output)
-        .map(|name| name.to_string());
+        .map(|name| name.display().to_string());
     unsafe { PropVariantClear(&raw mut value) }.map_err(|_| PlayerError::Output)?;
     name
 }
